@@ -20,11 +20,11 @@ const MasterpieceHero = () => {
         className="w-full max-w-5xl select-none object-contain"
       />
 
-      <p className="mt-5 text-center text-sm font-medium uppercase tracking-[0.2em] text-white/80">
+      <p className="mt-5 text-center text-sm font-medium uppercase tracking-[0.2em]" style={{ color: '#e4ee23' }}>
         We Deliver Artificial Intelligence Solutions That Prioritize Return on Investment, In Record Time.
       </p>
 
-      <p className="mt-5 text-center text-sm text-white/50">© 2026 Artificial Intelligence Developments, LLC</p>
+      <p className="mt-5 text-center text-sm" style={{ color: '#fc0801' }}>© 2026 Artificial Intelligence Developments, LLC</p>
     </div>
   );
 };
